@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Handoff.AgentService/Handoff.AgentService.csproj" />
+  <Project Path="Handoff.AppHost/Handoff.AppHost.csproj" />
+  <Project Path="Handoff.ServiceDefaults/Handoff.ServiceDefaults.csproj" />
+  <Project Path="Handoff.Tests/Handoff.Tests.csproj" />
+</Solution>
